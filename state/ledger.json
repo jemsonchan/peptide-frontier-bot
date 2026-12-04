@@ -20,30 +20,6 @@
       "cost": "0.001",
       "note": "users/me",
       "ref": "me",
-      "ts": "2026-09-05T11:49:15.669166+00:00",
-      "units": 1
-    },
-    {
-      "action": "read_mentions",
-      "cost": "0.005",
-      "note": "5 mentions",
-      "ref": "2072968799972728832",
-      "ts": "2026-09-05T11:49:15.802384+00:00",
-      "units": 5
-    },
-    {
-      "action": "read_search",
-      "cost": "0.050",
-      "note": "10 posts",
-      "ref": "(GLP-1 OR incretin) (study OR \"n=\" OR en",
-      "ts": "2026-09-05T11:49:15.946111+00:00",
-      "units": 10
-    },
-    {
-      "action": "read_mentions",
-      "cost": "0.001",
-      "note": "users/me",
-      "ref": "me",
       "ts": "2026-09-06T12:07:45.344450+00:00",
       "units": 1
     },
@@ -1870,5 +1846,5 @@
   "month_spend": "0.004000",
   "pause_reason": "",
   "paused_until": null,
-  "updated": "2026-12-04T10:43:32.962137+00:00"
+  "updated": "2026-12-04T16:56:48.643128+00:00"
 }

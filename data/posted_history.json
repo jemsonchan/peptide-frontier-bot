@@ -734,6 +734,13 @@
       "topic": "Myth: 'research use only' labels mean a compound is FDA-approved or safe for humans",
       "text": "Myth: \"Research use only\" labels mean a compound is vetted for humans. As noted in a 2026 public health review (\"Unregulated Peptide Use in the Age of Biohacking\"), this is a legal loophole, not a safety stamp. Gray-market vials completely bypass FDA human clinical trials.",
       "tweet_id": null
+    },
+    {
+      "date": "2026-12-04T21:54:38Z",
+      "pillar": "study",
+      "topic": "A recent trial on GLP-1 and cardiovascular or metabolic outcomes",
+      "text": "A 2026 systematic review and meta-analysis of RCTs (\"GLP-1-based therapies for reduction of heart failure and cardiovascular outcomes\") highlights measurable reductions in major adverse cardiac events. Crucially, the data separates glycemic impact from direct CV protection.",
+      "tweet_id": null
     }
   ]
 }

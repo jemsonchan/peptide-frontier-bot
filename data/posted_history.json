@@ -748,6 +748,13 @@
       "topic": "The 2026 obesity-drug pipeline: which readouts are still expected this year",
       "text": "The 2026 pipeline extends past simple incretins. Emerging cardiometabolic development models—such as the digital twin frameworks detailed in a 2026 review—are shifting trial design toward predictive organ-specific profiling rather than broad, trial-and-error human cohorts.",
       "tweet_id": null
+    },
+    {
+      "date": "2026-12-06T21:43:14Z",
+      "pillar": "numeracy",
+      "topic": "Concentration = mass / volume: the one equation that prevents most dosing mistakes",
+      "text": "Concentration = mass ÷ volume. If you dissolve a 10 mg vial in 2 mL of water, your concentration is 5 mg/mL, not 10 mg. Dosing errors happen when people confuse the mass in the vial with the concentration in the syringe. Always calculate volume first.",
+      "tweet_id": null
     }
   ]
 }

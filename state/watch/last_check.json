@@ -1,4 +1,8 @@
 {
-  "checked": "2026-11-30T22:43:44.889048+00:00",
-  "changed": []
+  "checked": "2026-12-07T23:03:03.127073+00:00",
+  "changed": [
+    "x-algorithm-readme",
+    "x-api-pricing",
+    "x-api-rate-limits"
+  ]
 }

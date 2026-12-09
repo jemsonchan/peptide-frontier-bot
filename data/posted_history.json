@@ -762,6 +762,13 @@
       "topic": "Concentration = mass / volume: the one equation that prevents most dosing mistakes",
       "text": "Concentration = mass ÷ volume. If you dissolve a 10 mg vial in 2 mL, your concentration is 5 mg/mL, not 10 mg. Dosing errors happen when people confuse the total mass in the vial with the concentration per mL in the syringe. Always calculate volume first.",
       "tweet_id": null
+    },
+    {
+      "date": "2026-12-09T00:36:29Z",
+      "pillar": "study",
+      "topic": "A recent trial on GLP-1 and cardiovascular or metabolic outcomes",
+      "text": "A 2026 target trial emulation in patients with incident lung cancer (\"Cardiovascular outcomes and mortality risk...\") found lower mortality rates with GLP-1 RAs versus SGLT-2 inhibitors. Crucially, this is observational modeling, not a randomized trial.",
+      "tweet_id": null
     }
   ]
 }

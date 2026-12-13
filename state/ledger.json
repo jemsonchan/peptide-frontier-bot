@@ -20,46 +20,6 @@
       "cost": "0.001",
       "note": "users/me",
       "ref": "me",
-      "ts": "2026-09-14T15:00:01.989911+00:00",
-      "units": 1
-    },
-    {
-      "action": "read_mentions",
-      "cost": "0.005",
-      "note": "5 mentions",
-      "ref": "2072968799972728832",
-      "ts": "2026-09-14T15:00:02.209521+00:00",
-      "units": 5
-    },
-    {
-      "action": "read_search",
-      "cost": "0.050",
-      "note": "10 posts",
-      "ref": "(retatrutide OR tirzepatide OR semagluti",
-      "ts": "2026-09-14T15:00:02.419423+00:00",
-      "units": 10
-    },
-    {
-      "action": "read_own_timeline",
-      "cost": "0.020",
-      "note": "20 own",
-      "ref": "2072968799972728832",
-      "ts": "2026-09-14T15:56:06.846717+00:00",
-      "units": 20
-    },
-    {
-      "action": "read_mentions",
-      "cost": "0.001",
-      "note": "6 mentions",
-      "ref": "2072968799972728832",
-      "ts": "2026-09-14T20:56:16.521535+00:00",
-      "units": 1
-    },
-    {
-      "action": "read_mentions",
-      "cost": "0.001",
-      "note": "users/me",
-      "ref": "me",
       "ts": "2026-09-15T13:30:35.061754+00:00",
       "units": 1
     },
@@ -1718,5 +1678,5 @@
   "month_spend": "0.013000",
   "pause_reason": "",
   "paused_until": null,
-  "updated": "2026-12-13T09:12:18.962115+00:00"
+  "updated": "2026-12-13T23:44:41.477396+00:00"
 }

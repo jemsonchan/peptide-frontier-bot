@@ -797,6 +797,13 @@
       "topic": "How to read an insulin syringe: units on the barrel vs the volume you actually draw",
       "text": "Insulin syringes are marked in units, not milligrams. A U-100 syringe means 100 units equals 1 mL of fluid volume. If your reconstituted solution is 5 mg/mL, 10 units on the barrel delivers 0.1 mL—which equals 0.5 mg, not 10 mg. Match your volume math to the barrel's scale.",
       "tweet_id": null
+    },
+    {
+      "date": "2026-12-15T11:16:37Z",
+      "pillar": "numeracy",
+      "topic": "Reconstitution math: a 10 mg vial in 1 mL vs 3 mL gives completely different concentrations",
+      "text": "A 10 mg vial dissolved in 1 mL yields 10 mg/mL. Add 3 mL instead, and your concentration drops to 2.5 mg/mL. \n\nTotal mass remains 10 mg, but strength per mL changes fourfold. Syringe accuracy depends entirely on dividing mass by your actual total volume.",
+      "tweet_id": null
     }
   ]
 }

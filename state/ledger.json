@@ -8,37 +8,13 @@
     "2100747186375905280": "2026-10-12T21:23:54.845527+00:00"
   },
   "billed_today": {
-    "2026-12-14": [
+    "2026-12-15": [
       "user:me"
     ]
   },
   "conversation_log": {},
   "day_spend": "0.001000",
   "entries": [
-    {
-      "action": "read_mentions",
-      "cost": "0.001",
-      "note": "users/me",
-      "ref": "me",
-      "ts": "2026-09-15T13:30:35.061754+00:00",
-      "units": 1
-    },
-    {
-      "action": "read_mentions",
-      "cost": "0.006",
-      "note": "6 mentions",
-      "ref": "2072968799972728832",
-      "ts": "2026-09-15T13:30:35.213906+00:00",
-      "units": 6
-    },
-    {
-      "action": "read_search",
-      "cost": "0.050",
-      "note": "10 posts",
-      "ref": "(\"BPC-157\" OR \"TB-500\" OR ipamorelin) -i",
-      "ts": "2026-09-15T13:30:35.394120+00:00",
-      "units": 10
-    },
     {
       "action": "read_mentions",
       "cost": "0.001",
@@ -1678,13 +1654,21 @@
       "ref": "me",
       "ts": "2026-12-14T03:58:43.062909+00:00",
       "units": 1
+    },
+    {
+      "action": "read_mentions",
+      "cost": "0.001",
+      "note": "users/me",
+      "ref": "me",
+      "ts": "2026-12-15T04:59:59.390277+00:00",
+      "units": 1
     }
   ],
   "joined_conversations": {},
   "kind_counts": {},
   "month": "2026-12",
-  "month_spend": "0.014000",
+  "month_spend": "0.015000",
   "pause_reason": "",
   "paused_until": null,
-  "updated": "2026-12-14T12:55:16.105075+00:00"
+  "updated": "2026-12-15T04:59:59.549748+00:00"
 }

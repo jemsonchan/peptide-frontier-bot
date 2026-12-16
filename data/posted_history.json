@@ -804,6 +804,13 @@
       "topic": "Reconstitution math: a 10 mg vial in 1 mL vs 3 mL gives completely different concentrations",
       "text": "A 10 mg vial dissolved in 1 mL yields 10 mg/mL. Add 3 mL instead, and your concentration drops to 2.5 mg/mL. \n\nTotal mass remains 10 mg, but strength per mL changes fourfold. Syringe accuracy depends entirely on dividing mass by your actual total volume.",
       "tweet_id": null
+    },
+    {
+      "date": "2026-12-16T22:08:06Z",
+      "pillar": "study",
+      "topic": "A recent VK2735 (oral or injectable) metabolic candidate readout",
+      "text": "A 2024 Phase 2 trial in the Lancet on oral VK2735 evaluated a daily dual GLP-1/GIP agonist for obesity. Results demonstrated dose-dependent weight reduction over 13 weeks. Crucially, gastrointestinal events were the primary limitation, requiring further Phase 3 evaluation.",
+      "tweet_id": null
     }
   ]
 }

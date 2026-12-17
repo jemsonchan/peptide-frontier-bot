@@ -811,6 +811,13 @@
       "topic": "A recent VK2735 (oral or injectable) metabolic candidate readout",
       "text": "A 2024 Phase 2 trial in the Lancet on oral VK2735 evaluated a daily dual GLP-1/GIP agonist for obesity. Results demonstrated dose-dependent weight reduction over 13 weeks. Crucially, gastrointestinal events were the primary limitation, requiring further Phase 3 evaluation.",
       "tweet_id": null
+    },
+    {
+      "date": "2026-12-17T18:54:04Z",
+      "pillar": "myth",
+      "topic": "Myth: stopping a GLP-1 locks in the results",
+      "text": "Myth: stopping GLP-1s locks in metabolic results. \n\nA 2026 systematic review shows consistent weight regain after discontinuation, returning toward baseline. \n\nThe underlying physiology isn't \"cured\"; the drug is a continuous lever, not a permanent reset.",
+      "tweet_id": null
     }
   ]
 }

@@ -17,14 +17,6 @@
   "entries": [
     {
       "action": "read_own_timeline",
-      "cost": "0.005",
-      "note": "5 own",
-      "ref": "2072968799972728832",
-      "ts": "2026-09-20T16:28:13.835676+00:00",
-      "units": 5
-    },
-    {
-      "action": "read_own_timeline",
       "cost": "0.001",
       "note": "5 own",
       "ref": "2072968799972728832",
@@ -1574,5 +1566,5 @@
   "month_spend": "0.019000",
   "pause_reason": "",
   "paused_until": null,
-  "updated": "2026-12-19T14:05:32.121534+00:00"
+  "updated": "2026-12-19T17:16:14.176019+00:00"
 }

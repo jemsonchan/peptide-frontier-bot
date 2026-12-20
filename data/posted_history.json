@@ -832,6 +832,13 @@
       "topic": "Compounding pharmacy landscape after semaglutide/tirzepatide shortages ended",
       "text": "Compounding pharmacy landscape after semaglutide/tirzepatide shortages ended. What the evidence actually shows — decoded, not hyped (see 2026). Educational, not medical advice.",
       "tweet_id": null
+    },
+    {
+      "date": "2026-12-20T18:13:09Z",
+      "pillar": "numeracy",
+      "topic": "Milligram vs microgram errors: the 1000x mistake and why it matters",
+      "text": "Conflating milligrams (mg) and micrograms (mcg) is a 1,000x dosing error. \n\nIf a protocol calls for 250 mcg and you measure 250 mg, you have overdosed by a thousandfold. \n\nAlways check your prefix. Mass calculations require strict attention to decimal placement.",
+      "tweet_id": null
     }
   ]
 }

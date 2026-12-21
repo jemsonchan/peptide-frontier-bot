@@ -1,7 +1,6 @@
 {
-  "checked": "2026-12-15T06:50:23.333200+00:00",
+  "checked": "2026-12-21T19:14:15.387787+00:00",
   "changed": [
-    "x-api-pricing",
-    "x-api-rate-limits"
+    "x-api-pricing"
   ]
 }

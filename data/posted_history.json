@@ -839,6 +839,13 @@
       "topic": "Milligram vs microgram errors: the 1000x mistake and why it matters",
       "text": "Conflating milligrams (mg) and micrograms (mcg) is a 1,000x dosing error. \n\nIf a protocol calls for 250 mcg and you measure 250 mg, you have overdosed by a thousandfold. \n\nAlways check your prefix. Mass calculations require strict attention to decimal placement.",
       "tweet_id": null
+    },
+    {
+      "date": "2026-12-21T21:59:13Z",
+      "pillar": "mechanism",
+      "topic": "Why glucagon agonism can increase energy expenditure, not just suppress appetite",
+      "text": "Glucagon isn't just a counter-regulatory hormone for glucose. The 2026 review on metabolic polyagonism shows that when co-agonized with GLP-1, glucagon receptor activation stimulates hepatic lipid oxidation and thermogenesis, actively increasing energy expenditure.",
+      "tweet_id": null
     }
   ]
 }

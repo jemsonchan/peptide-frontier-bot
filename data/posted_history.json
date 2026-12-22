@@ -846,6 +846,13 @@
       "topic": "Why glucagon agonism can increase energy expenditure, not just suppress appetite",
       "text": "Glucagon isn't just a counter-regulatory hormone for glucose. The 2026 review on metabolic polyagonism shows that when co-agonized with GLP-1, glucagon receptor activation stimulates hepatic lipid oxidation and thermogenesis, actively increasing energy expenditure.",
       "tweet_id": null
+    },
+    {
+      "date": "2026-12-22T20:17:56Z",
+      "pillar": "numeracy",
+      "topic": "Why IU (units) are not milligrams, and how insulin-syringe markings mislead people",
+      "text": "IU (units) measure biological activity, not milligrams of mass. On a U-100 insulin syringe, 100 units = 1 mL. Conflating arbitrary tick marks with mg dosing leads to severe calculation errors. Always base your math on mg/mL concentration, never raw syringe units.",
+      "tweet_id": null
     }
   ]
 }

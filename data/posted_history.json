@@ -853,6 +853,13 @@
       "topic": "Why IU (units) are not milligrams, and how insulin-syringe markings mislead people",
       "text": "IU (units) measure biological activity, not milligrams of mass. On a U-100 insulin syringe, 100 units = 1 mL. Conflating arbitrary tick marks with mg dosing leads to severe calculation errors. Always base your math on mg/mL concentration, never raw syringe units.",
       "tweet_id": null
+    },
+    {
+      "date": "2026-12-23T19:51:48Z",
+      "pillar": "study",
+      "topic": "A recent retatrutide Phase 3 (TRIUMPH) result and its key limitation",
+      "text": "The 2026 review on retatrutide's molecular design highlights its GIP/GLP-1/glucagon triple-agonist mechanism, showing robust metabolic shifts in Phase 3 trials. Limitation: emerging data still lack multi-year cardiovascular hard endpoints to confirm long-term safety.",
+      "tweet_id": null
     }
   ]
 }

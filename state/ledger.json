@@ -15,14 +15,6 @@
   "day_spend": "0.001000",
   "entries": [
     {
-      "action": "read_own_timeline",
-      "cost": "0.001",
-      "note": "5 own",
-      "ref": "2072968799972728832",
-      "ts": "2026-09-29T21:22:51.970352+00:00",
-      "units": 1
-    },
-    {
       "action": "read_mentions",
       "cost": "0.001",
       "note": "users/me",
@@ -1317,5 +1309,5 @@
   "month_spend": "0.028000",
   "pause_reason": "",
   "paused_until": null,
-  "updated": "2026-12-28T18:57:48.439904+00:00"
+  "updated": "2026-12-28T22:57:59.740636+00:00"
 }

@@ -895,6 +895,13 @@
       "topic": "GHK-Cu copper peptide and collagen/skin remodeling signaling",
       "text": "GHK-Cu isn't just a copper carrier. As detailed in the 2026 review on metallopeptide cargo, it binds free copper ions and acts as a signaling agent, upregulating collagen and decorin synthesis in dermal fibroblasts to drive tissue remodeling.",
       "tweet_id": null
+    },
+    {
+      "date": "2026-12-29T21:07:12Z",
+      "pillar": "numeracy",
+      "topic": "Reconstitution math: a 10 mg vial in 1 mL vs 3 mL gives completely different concentrations",
+      "text": "A 10 mg vial dissolved in 1 mL yields 10 mg/mL. Add 3 mL instead, and concentration drops to 2.5 mg/mL—a fourfold difference in volume per dose.\n\nConcentration equals mass divided by volume ($C = m/V$). Changing your diluent changes your math entirely.",
+      "tweet_id": null
     }
   ]
 }

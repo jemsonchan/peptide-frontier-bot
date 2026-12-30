@@ -7,45 +7,13 @@
     "2100747186375905280": "2026-10-12T21:23:54.845527+00:00"
   },
   "billed_today": {
-    "2026-12-29": [
+    "2026-12-30": [
       "user:me"
     ]
   },
   "conversation_log": {},
   "day_spend": "0.001000",
   "entries": [
-    {
-      "action": "read_mentions",
-      "cost": "0.001",
-      "note": "users/me",
-      "ref": "me",
-      "ts": "2026-10-01T00:39:15.419275+00:00",
-      "units": 1
-    },
-    {
-      "action": "read_mentions",
-      "cost": "0.006",
-      "note": "6 mentions",
-      "ref": "2072968799972728832",
-      "ts": "2026-10-01T00:39:15.577061+00:00",
-      "units": 6
-    },
-    {
-      "action": "read_own_timeline",
-      "cost": "0.005",
-      "note": "5 own",
-      "ref": "2072968799972728832",
-      "ts": "2026-10-01T00:39:15.696135+00:00",
-      "units": 5
-    },
-    {
-      "action": "read_search",
-      "cost": "0.050",
-      "note": "10 posts",
-      "ref": "(GLP-1 OR incretin) (study OR \"n=\" OR en",
-      "ts": "2026-10-01T00:39:15.861606+00:00",
-      "units": 10
-    },
     {
       "action": "read_own_timeline",
       "cost": "0.001",
@@ -1269,13 +1237,21 @@
       "ref": "me",
       "ts": "2026-12-29T01:02:46.362774+00:00",
       "units": 1
+    },
+    {
+      "action": "read_mentions",
+      "cost": "0.001",
+      "note": "users/me",
+      "ref": "me",
+      "ts": "2026-12-30T02:00:36.860979+00:00",
+      "units": 1
     }
   ],
   "joined_conversations": {},
   "kind_counts": {},
   "month": "2026-12",
-  "month_spend": "0.029000",
+  "month_spend": "0.030000",
   "pause_reason": "",
   "paused_until": null,
-  "updated": "2026-12-29T22:41:23.790831+00:00"
+  "updated": "2026-12-30T02:00:36.974200+00:00"
 }

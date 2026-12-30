@@ -902,6 +902,13 @@
       "topic": "Reconstitution math: a 10 mg vial in 1 mL vs 3 mL gives completely different concentrations",
       "text": "A 10 mg vial dissolved in 1 mL yields 10 mg/mL. Add 3 mL instead, and concentration drops to 2.5 mg/mL—a fourfold difference in volume per dose.\n\nConcentration equals mass divided by volume ($C = m/V$). Changing your diluent changes your math entirely.",
       "tweet_id": null
+    },
+    {
+      "date": "2026-12-30T20:37:50Z",
+      "pillar": "study",
+      "topic": "A recent BPC-157 study — what it actually measured and in what model",
+      "text": "The 2026 analysis in \"Real-World Use, Dosing, and Reported Side Effects of BPC-157 and TB-500\" highlights a major evidence gap.\n\nLimitation: nearly all published human data relies on retrospective self-reports from online communities rather than controlled clinical trials.",
+      "tweet_id": null
     }
   ]
 }

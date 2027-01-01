@@ -6,9 +6,13 @@
     "2088815634767622144": "2026-10-17T19:20:32.808401+00:00",
     "2100747186375905280": "2026-10-12T21:23:54.845527+00:00"
   },
-  "billed_today": {},
+  "billed_today": {
+    "2027-01-01": [
+      "user:me"
+    ]
+  },
   "conversation_log": {},
-  "day_spend": "0.000000",
+  "day_spend": "0.001000",
   "entries": [
     {
       "action": "read_own_timeline",
@@ -1169,13 +1173,21 @@
       "ref": "me",
       "ts": "2026-12-31T01:48:06.872965+00:00",
       "units": 1
+    },
+    {
+      "action": "read_mentions",
+      "cost": "0.001",
+      "note": "users/me",
+      "ref": "me",
+      "ts": "2027-01-01T01:58:05.203553+00:00",
+      "units": 1
     }
   ],
   "joined_conversations": {},
   "kind_counts": {},
   "month": "2027-01",
-  "month_spend": "0.000000",
+  "month_spend": "0.001000",
   "pause_reason": "",
   "paused_until": null,
-  "updated": "2027-01-01T01:14:22.672411+00:00"
+  "updated": "2027-01-01T01:58:05.313081+00:00"
 }
